@@ -1,9 +1,9 @@
-Welcome to the MongoDB-Task02 wiki!
-![Screenshot 2023-04-28 170119](https://user-images.githubusercontent.com/123359501/235137683-4104e79b-9fcb-4875-b7e2-ecac75261c83.png)
-![Screenshot 2023-04-28 161208](https://user-images.githubusercontent.com/123359501/235137742-3ecdee31-9db0-4695-a8c0-75fa3f0d1e41.png)
-![Screenshot 2023-04-28 141403](https://user-images.githubusercontent.com/123359501/235137754-562580a6-d4dd-46e4-b0b3-bb9ac299af59.png)
-![Screenshot 2023-04-28 141036](https://user-images.githubusercontent.com/123359501/235137763-9cd60149-e88f-4c62-bc84-719bfecd5627.png)
-![Screenshot 2023-04-28 135726](https://user-images.githubusercontent.com/123359501/235137776-33187d1c-bd4a-4078-af62-ce196a5efab3.png)
-![Screenshot 2023-04-28 134915](https://user-images.githubusercontent.com/123359501/235137786-3ac44a5a-14a2-4272-b019-8f5d3d614fd0.png)
-![Screenshot 2023-04-28 134723](https://user-images.githubusercontent.com/123359501/235137794-2ff8c4a5-2228-48b0-bc80-f87959c75bc9.png)
-![Screenshot 2023-04-28 080123](https://user-images.githubusercontent.com/123359501/235137800-9eb7cd59-4622-43c5-99a5-4d1fb74f60ba.png)
+![Screenshot 2023-04-28 080123](https://user-images.githubusercontent.com/123359501/235138021-07de0855-e85a-40ed-96af-e6183dea9b29.png)
+![Screenshot 2023-04-28 134723](https://user-images.githubusercontent.com/123359501/235138034-51181d09-3ec1-4bff-b548-adc86464c83b.png)
+![Screenshot 2023-04-28 134915](https://user-images.githubusercontent.com/123359501/235138044-a6c95522-45d5-42a4-890c-759c1365ee02.png)
+![Screenshot 2023-04-28 135726](https://user-images.githubusercontent.com/123359501/235138050-f0e1759b-f21b-4bc4-b2dc-1deba453f489.png)
+![Screenshot 2023-04-28 141036](https://user-images.githubusercontent.com/123359501/235138053-398cbc33-e7d1-452c-9f3c-638a5ffbc53e.png)
+![Screenshot 2023-04-28 141403](https://user-images.githubusercontent.com/123359501/235138075-a5e454f9-e792-44b9-b4a2-87a8ddc56c0c.png)
+![Screenshot 2023-04-28 163031](https://user-images.githubusercontent.com/123359501/235138192-d0b3e12a-1a61-451e-a6fa-7c9020489c15.png)
+![Screenshot 2023-04-28 170119](https://user-images.githubusercontent.com/123359501/235138110-5a9fade3-fd02-4b7a-bb26-7346762cdf25.png)
+
